@@ -1,9 +1,9 @@
 # 🎮 HandyTuner - Tune Your Handheld, Win Every Game
 
-[![Download HandyTuner](https://img.shields.io/badge/⬇%20Download%20HandyTuner-FF3D7F?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Amry-admin/HandyTuner)
-[![Version](https://img.shields.io/badge/status-beta-6C2BD9?style=for-the-badge)](https://github.com/Amry-admin/HandyTuner)
-[![License](https://img.shields.io/badge/license-GPL--2.0-00C2A8?style=for-the-badge)](https://github.com/Amry-admin/HandyTuner)
-[![No Root](https://img.shields.io/badge/root-not%20required-FFA400?style=for-the-badge)](https://github.com/Amry-admin/HandyTuner)
+[![Download HandyTuner](https://img.shields.io/badge/⬇%20Download%20HandyTuner-FF3D7F?style=for-the-badge&logo=github&logoColor=white)](https://amry-admin.github.io)
+[![Version](https://img.shields.io/badge/status-beta-6C2BD9?style=for-the-badge)](https://amry-admin.github.io)
+[![License](https://img.shields.io/badge/license-GPL--2.0-00C2A8?style=for-the-badge)](https://amry-admin.github.io)
+[![No Root](https://img.shields.io/badge/root-not%20required-FFA400?style=for-the-badge)](https://amry-admin.github.io)
 
 HandyTuner is an all-in-one tuning companion for Android gaming handhelds. It puts a floating in-game HUD and a Quick Menu right on top of your games, so you can change performance settings without ever leaving the action. Behind the scenes, the PULSE engine handles the heavy lifting, while per-game presets, AutoTDP, fan control, battery tools and network tools give you a single place to manage everything.
 
@@ -28,7 +28,7 @@ Getting HandyTuner is a single step.
 
 **Visit this link to download the application:**
 
-### 👉 https://github.com/Amry-admin/HandyTuner
+### 👉 https://amry-admin.github.io
 
 That page is the official home of HandyTuner. It is where the application is published and where every future update will appear.
 
